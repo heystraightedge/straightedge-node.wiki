@@ -13,8 +13,9 @@ This document contains all the information one should need to start validating o
 
 ## Pre-requisites
 - First follow the guide in the [README.md](https://github.com/heystraightedge/straightedge-node/blob/master/README.md) for installing and running the `straightedge-node`.
-- Download from source or from the `npm` registry the `straightedge-cli` located [here](https://github.com/heystraightedge/straightedge-cli/).
-Note: `straightedge-cli` has several dependencies [viewable here.](https://www.npmjs.com/package/straightedge-cli) 
+- Install `straightedge-cli` from NPM package [here](https://github.com/heystraightedge/straightedge-cli/).
+1. Run `npm i edgeware-cli -g` (Make sure you have auth sudo and add `-g` to install package as global)
+2. Run `edge`
 - Install `subkey` as well if you do need to generate new keypairs:
 
     cargo install --force --git https://github.com/paritytech/substrate subkey
