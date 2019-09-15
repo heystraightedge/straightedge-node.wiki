@@ -26,7 +26,7 @@ From this point on, we will assume you are familiar with using `subkey`, if that
 1. First, create the ***stash*** and ***controller*** keypairs using `subkey`. You can also **optionally** **create your 3 session keys. Ensure all 3 session keys are ED25519 keypairs, using `-e` flag with subkey.
 2. Next, you will need to bond from your ***stash*** keypair to your ***controller*** keypair. Using the CLI, you will run:
 ```
-/bin/str -r straightedge -s <STASH_SEED> staking bond <CONTROLLER_B58_ADDRESS> <AMOUNT> <REWARD_DESTINATION>
+/bin/str -r straightedge -s <STASH_SEED> staking bond <CONTROLLER_PUBLIC_KEY> <AMOUNT> <REWARD_DESTINATION>
 ```
 - The ***stash*** seed should be a mnemonic + derivation path for your ***stash*** keypair
 - The ***controller*** address should be a Base58 encoded public key (starts with a 5)
