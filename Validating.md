@@ -65,7 +65,7 @@ Now you will need to install the `straightedge-node` to start validating with th
 
 ## If you already have session keys:
 
-For example, if you were selected to participate as a validator from the Edgeware Lockdrop, you will likely want to input the keys you have generated to your node's keystore. Or if you have a generated a set of keys previously that you want to use for validating, these commands will guide you through that process.
+For example, if you were selected to participate as a validator from the Edgeware Lockdrop, you will likely want to input the keys you have generated to your node's keystore. Or if you have generated a set of keys previously that you want to use for validating, these commands will guide you through that process.
 
     curl -H 'Content-Type: application/json' --data '{ "jsonrpc":"2.0", "method":"author_insertKey", "params":["aura", "SESSION_KEY_SEED", "<public_key>"],"id":1 }' localhost:9933
     curl -H 'Content-Type: application/json' --data '{ "jsonrpc":"2.0", "method":"author_insertKey", "params":["gran", "SESSION_KEY_SEED", "<public_key>"],"id":1 }' localhost:9933
